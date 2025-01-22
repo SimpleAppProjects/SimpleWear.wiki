@@ -1,6 +1,6 @@
 Companion app for SimpleWear
 
-Latest version: [SimpleWear Settings v1.3.0](https://github.com/SimpleAppProjects/SimpleWear/releases/download/untagged-7e8d422dadc1606e9def/wearsettings-release-1.3.0.apk)
+Latest version: [SimpleWear Settings v1.3.0](https://github.com/SimpleAppProjects/SimpleWear/releases/download/v1.16.0_beta/wearsettings-release-1.3.0.apk)
 
 Previous version: [SimpleWear Settings v1.2.0](https://github.com/SimpleAppProjects/SimpleWear/releases/download/v1.15.2-release/wearsettings-release-1.2.0.apk)
 
